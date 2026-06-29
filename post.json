@@ -1,0 +1,7 @@
+{
+  "repo": "https://github.com/ryanda9910/logfrisk",
+  "card": "https://raw.githubusercontent.com/ryanda9910/logfrisk/main/assets/social-card.png",
+  "alt": "Terminal showing logfrisk frisking a git diff: it flags a bearer token logged at auth.ts:31 (critical), a console.log(user) dump of email and passwordHash at auth.ts:33 (high), and a raw logger.error(err) at auth.ts:35 (escalated), then says 1 leak needs your decision before this is done.",
+  "threads": "Agent codingmu nambah satu baris log, bilang 'beres', terus token sama email user ikut terkirim ke Datadog/Sentry. logfrisk itu skill Claude Code yang menggeledah baris log di diff-nya sendiri buat cari secret sama data pribadi sebelum tanda tangan selesai. Si pembunuh diam-diam: console.log(req.body) yang buang seluruh objek. Yang aman diredaksi, yang butuh keputusanmu dieskalasi, dan gak mau bilang selesai selagi ada yang bocor.\n\nhttps://github.com/ryanda9910/logfrisk",
+  "bluesky": "Your agent adds a log line, says done, and ships a token and a user's email to Datadog. logfrisk is a Claude Code skill that frisks its own log lines for secrets and PII before signing off. console.log(req.body) is the silent leak it catches."
+}
