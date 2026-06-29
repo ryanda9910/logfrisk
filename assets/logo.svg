@@ -1,0 +1,17 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="logfrisk">
+  <rect width="128" height="128" rx="28" fill="#0D0F12"/>
+  <rect x="0.5" y="0.5" width="127" height="127" rx="27.5" stroke="#34D399" stroke-opacity="0.18"/>
+  <!-- log / console frame -->
+  <rect x="26" y="30" width="76" height="58" rx="7" fill="none" stroke="#3A4048" stroke-width="5"/>
+  <!-- log lines (grey = clean) -->
+  <line x1="36" y1="44" x2="78" y2="44" stroke="#3A4048" stroke-width="4" stroke-linecap="round"/>
+  <line x1="36" y1="74" x2="70" y2="74" stroke="#3A4048" stroke-width="4" stroke-linecap="round"/>
+  <!-- the leaking line (red) with a key glyph = secret in the log -->
+  <line x1="36" y1="59" x2="64" y2="59" stroke="#F87171" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="74" cy="59" r="4.2" fill="none" stroke="#F87171" stroke-width="3"/>
+  <line x1="77" y1="59" x2="86" y2="59" stroke="#F87171" stroke-width="3" stroke-linecap="round"/>
+  <line x1="84" y1="59" x2="84" y2="63" stroke="#F87171" stroke-width="3" stroke-linecap="round"/>
+  <!-- magnifier frisking the leak -->
+  <circle cx="78" cy="74" r="21" fill="none" stroke="#34D399" stroke-width="6"/>
+  <line x1="94" y1="90" x2="106" y2="102" stroke="#34D399" stroke-width="8" stroke-linecap="round"/>
+</svg>
